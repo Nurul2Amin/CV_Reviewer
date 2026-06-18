@@ -1,0 +1,6 @@
+{
+  "name": "CV Match",
+  "description": "A modern, minimalist, and professional CV vs Job Description analyzer running directly in the browser via Google Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
